@@ -1,7 +1,7 @@
-/student-attendance-system
+''' student-attendance-system
 │
-├── /src
-│   ├── /components      # Reusable UI (Buttons, Navbar)
+├── /src 
+│   ├── /components      # Reusable UI (Buttons, Navbar) 
 │   ├── /pages           # Main Views (Scanner.js, Dashboard.js)
 │   ├── /hooks           # Logic for Camera/Database calls
 │   ├── App.js           # Main Entry Point
@@ -9,7 +9,12 @@
 │
 ├── /public              # Static assets (Images, Icons)
 ├── package.json         # Project dependencies
-└── README.md            # How to run the app
+└── README.md     '''    # How to run the app 
+
+
+
+
+
 
 ​🎓 Student Attendance System (React + Node.js)
 
